@@ -1,11 +1,103 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>James Todd | Aspiring Network Engineer</title>
+    <meta charset="UTF-8">
+    <title>James Todd | Network Engineer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<header>
     <h1>James Todd</h1>
     <p>Open University Computing & IT Student</p>
     <p>Aspiring Network Engineer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#projects">Projects</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am studying BSc Computing & IT (Software Engineering, Communications and Networking)
+        with the Open University while building practical skills in networking,
+        programming and automation.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="card">
+        <h3>Networking</h3>
+        <ul>
+            <li>TCP/IP</li>
+            <li>IPv4 & IPv6</li>
+            <li>Switching & Routing</li>
+            <li>DNS & DHCP</li>
+            <li>Wireless Networking</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Programming</h3>
+        <ul>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>C</li>
+            <li>C#</li>
+            <li>HTML & CSS</li>
+        </ul>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2>Current Certifications</h2>
+    <ul>
+        <li>Cisco CCNA</li>
+        <li>DevOps Fundamentals</li>
+        <li>freeCodeCamp Full Stack Development</li>
+        <li>freeCodeCamp Foundational C#</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <button id="projectBtn">
+        Show Future Projects
+    </button>
+
+    <div id="projectList" class="hidden">
+        <ul>
+            <li>Network Automation Scripts</li>
+            <li>CCNA Lab Portfolio</li>
+            <li>TM252 Web Technology Projects</li>
+            <li>Python Networking Tools</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Site Statistics</h2>
+
+    <div class="stat-container">
+        <div class="stat">
+            <h3 id="counter">0</h3>
+            <p>Skills Learned</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 James Todd</p>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
